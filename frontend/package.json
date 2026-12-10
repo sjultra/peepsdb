@@ -46,5 +46,8 @@
   },
   "devDependencies": {
     "http-proxy-middleware": "^2.0.6"
+  },
+  "overrides": {
+    "tar": "^8.0.2"
   }
 }
